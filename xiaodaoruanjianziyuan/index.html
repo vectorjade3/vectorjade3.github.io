@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小刀软件资源网_绿色安全的电脑软件下载平台_小刀资源站</title>
+<meta name="description" content="小刀软件资源网专注绿色安全电脑软件下载，提供办公、系统工具、设计、影音等软件资源，人工审核、无捆绑、快速更新，是值得信赖的小刀资源站。">
+<meta name="keywords" content="小刀软件资源网,软件下载,绿色软件,系统工具,小刀资源站">
+<meta name="author" content="小刀软件资源网">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.xiaodao-soft.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="小刀软件资源网_绿色安全的电脑软件下载平台_小刀资源站">
+<meta property="og:description" content="小刀软件资源网专注绿色安全电脑软件下载，人工审核、无捆绑、快速更新。">
+<meta property="og:url" content="https://www.xiaodao-soft.com/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#1550b8;
+  --brand-soft:#e8f0ff;
+  --accent:#12a594;
+  --accent-soft:#e3f6f2;
+  --ink:#16202e;
+  --ink-2:#43536b;
+  --line:#dce4ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,32,46,.07);
+  --shadow-lg:0 14px 40px rgba(22,32,46,.13);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+h1,h2,h3{line-height:1.35;margin:0 0 .5em}
+h1{font-size:clamp(1.6rem,3.4vw,2.4rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.4vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem)}
+p{margin:0 0 1em}
+section{scroll-margin-top:78px}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:18px;height:64px}
+.logo{
+  font-weight:800;font-size:1.16rem;color:var(--ink);white-space:nowrap;
+  display:flex;align-items:center;gap:8px;letter-spacing:.5px;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:3px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;
+}
+.logo:hover{color:var(--brand)}
+.nav-links{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  color:var(--ink-2);padding:8px 12px;border-radius:9px;font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid #c6d8ff;border-radius:10px;padding:8px 13px;font-size:.9rem;font-weight:600;cursor:pointer;
+}
+.nav-search{
+  display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:11px;
+  padding:6px 10px;background:#fbfcfe;min-width:200px;
+}
+.nav-search input{
+  border:0;background:transparent;outline:none;font-size:.9rem;width:100%;color:var(--ink);
+  font-family:inherit;
+}
+.nav-search button{
+  border:0;background:var(--brand);color:#fff;border-radius:8px;padding:5px 11px;font-size:.84rem;
+  cursor:pointer;font-family:inherit;transition:background .2s;
+}
+.nav-search button:hover{background:var(--brand-dark)}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 12% -10%,#dfeaff 0%,rgba(223,234,255,0) 70%),
+    radial-gradient(700px 320px at 92% 8%,#dcf5ef 0%,rgba(220,245,239,0) 72%),
+    linear-gradient(180deg,#ffffff 0%,#f6f8fc 100%);
+  padding:clamp(38px,6vw,74px) 0 clamp(30px,4vw,52px);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,52px);align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--accent);
+  border:1px solid #bfe8e0;border-radius:999px;padding:5px 14px;font-size:.82rem;font-weight:700;
+  letter-spacing:.5px;margin-bottom:16px;
+}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.1rem);color:var(--ink-2);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border-radius:11px;padding:12px 22px;
+  font-weight:600;font-size:.96rem;border:1px solid transparent;cursor:pointer;
+  font-family:inherit;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c6d8ff}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:clamp(16px,3vw,36px);margin-top:30px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:var(--ink-2)}
+.hero-visual{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;
+  box-shadow:var(--shadow-lg);padding:18px;position:relative;
+}
+.hero-visual .bar{display:flex;gap:6px;margin-bottom:14px}
+.hero-visual .bar i{width:10px;height:10px;border-radius:50%;background:#ccd7e8;display:block}
+.hero-visual .bar i:first-child{background:#f4a9a9}
+.hero-visual .bar i:nth-child(2){background:#f6d59a}
+.hero-visual .bar i:nth-child(3){background:#a9dfc6}
+.app-row{display:flex;align-items:center;gap:12px;padding:10px;border-radius:10px;transition:background .2s}
+.app-row:hover{background:var(--brand-soft)}
+.app-icon{
+  width:42px;height:42px;border-radius:11px;flex:none;display:grid;place-items:center;
+  color:#fff;font-weight:800;font-size:.95rem;letter-spacing:.5px;
+}
+.app-icon.a{background:linear-gradient(135deg,#1f6feb,#4f9bff)}
+.app-icon.b{background:linear-gradient(135deg,#12a594,#3ad0b4)}
+.app-icon.c{background:linear-gradient(135deg,#7a5cf0,#a98cff)}
+.app-icon.d{background:linear-gradient(135deg,#ef7c4b,#f8ab6f)}
+.app-row .meta{min-width:0}
+.app-row .meta strong{display:block;font-size:.92rem;color:var(--ink)}
+.app-row .meta span{font-size:.78rem;color:var(--ink-2)}
+.app-row .tag{
+  margin-left:auto;font-size:.72rem;color:var(--accent);background:var(--accent-soft);
+  border-radius:999px;padding:3px 9px;font-weight:700;white-space:nowrap;
+}
+
+/* 通用区块头 */
+.sec{padding:clamp(40px,5.5vw,72px) 0}
+.sec-head{max-width:720px;margin-bottom:clamp(22px,3vw,36px)}
+.sec-head .kicker{
+  display:inline-block;color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:2px;
+  margin-bottom:8px;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+.sec.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(14px,2vw,22px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(16px,2.2vw,24px);box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c9d9f5}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:1.1rem;
+}
+.card.accent .ico{background:var(--accent-soft);color:#0b7d70}
+
+/* 筛选标签 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:22px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:7px 16px;font-size:.88rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.chip:hover{border-color:#b9cef2;color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,235,.24)}
+.dl-card{display:flex;flex-direction:column;gap:10px}
+.dl-card .top{display:flex;align-items:center;gap:12px}
+.dl-card .name{font-weight:700;font-size:1.02rem}
+.dl-card .sub{font-size:.8rem;color:var(--ink-2)}
+.dl-card .desc{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.dl-card .foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:4px}
+.size{font-size:.78rem;color:var(--ink-2);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.mini-btn{
+  margin-left:auto;border:1px solid #c6d8ff;background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:9px;padding:6px 14px;font-size:.84rem;font-weight:700;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.mini-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);padding:30px;border:1px dashed var(--line);
+  border-radius:var(--radius);background:#fff;font-size:.95rem;display:none;
+}
+
+/* 资讯列表 */
+.news-list{display:grid;gap:16px}
+.news-item{
+  display:grid;grid-template-columns:96px 1fr auto;gap:16px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;
+  transition:box-shadow .2s,transform .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateX(3px)}
+.news-date{
+  text-align:center;background:var(--brand-soft);color:var(--brand-dark);border-radius:10px;padding:8px 4px;
+  font-weight:800;line-height:1.2;
+}
+.news-date span{display:block;font-size:.72rem;font-weight:600;color:var(--ink-2)}
+.news-item h3{font-size:1rem;margin:0 0 3px}
+.news-item p{font-size:.88rem;color:var(--ink-2);margin:0}
+.news-item .rank{font-size:.78rem;color:var(--accent);font-weight:700;white-space:nowrap}
+
+/* 数据/信任条 */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.trust div{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+  text-align:center;box-shadow:var(--shadow);
+}
+.trust strong{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-dark)}
+.trust span{font-size:.85rem;color:var(--ink-2)}
+
+/* 步骤 */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px;position:relative;
+  box-shadow:var(--shadow);transition:transform .2s;
+}
+.step:hover{transform:translateY(-3px)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:var(--accent);color:#fff;font-weight:800;margin-bottom:12px;font-size:.95rem;
+}
+.step h3{font-size:1rem;margin-bottom:.3em}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* 文章区 */
+.article-block{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(20px,3vw,36px);box-shadow:var(--shadow);
+}
+.article-block h2{margin-top:0}
+.article-block h3{margin-top:1.6em;color:var(--brand-dark)}
+.article-block p{color:var(--ink-2)}
+.quote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);color:#0b6c61;
+  padding:14px 18px;border-radius:0 10px 10px 0;margin:18px 0;font-size:.94rem;
+}
+.article-meta{display:flex;gap:14px;flex-wrap:wrap;font-size:.84rem;color:var(--ink-2);margin-bottom:18px}
+.article-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;padding-top:20px;border-top:1px dashed var(--line)}
+.act-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;
+  padding:8px 16px;font-size:.88rem;font-weight:600;cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:7px;transition:all .18s;
+}
+.act-btn:hover{border-color:#b9cef2;color:var(--brand-dark);background:var(--brand-soft)}
+.act-btn.liked{background:#ffeef0;border-color:#ffc4cb;color:#c92a3d}
+.act-btn.marked{background:var(--accent-soft);border-color:#a5e0d5;color:#0b7d70}
+
+/* FAQ */
+.faq{display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:16px 18px;cursor:pointer;
+  font-family:inherit;font-size:.98rem;font-weight:700;color:var(--ink);display:flex;gap:12px;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{margin-left:auto;color:var(--brand);font-weight:800;transition:transform .2s;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 18px 16px;margin:0;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{max-height:280px}
+
+/* 投稿/弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,26,40,.5);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:100;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:26px;
+  box-shadow:var(--shadow-lg);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(10px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-top:0}
+.modal label{display:block;font-size:.86rem;font-weight:700;margin:14px 0 6px;color:var(--ink)}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#fbfcfe;outline:none;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand);background:#fff}
+.modal textarea{min-height:88px;resize:vertical}
+.modal-foot{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;border-radius:11px;padding:11px 22px;font-size:.9rem;z-index:200;
+  transition:opacity .25s,transform .25s;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 页脚 */
+.site-footer{background:#101a2b;color:#b9c6d9;padding:clamp(38px,5vw,58px) 0 26px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.site-footer a{color:#b9c6d9;font-size:.9rem;display:inline-block;padding:3px 0}
+.site-footer a:hover{color:#7fb2ff}
+.site-footer p{font-size:.88rem;color:#8fa1ba}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:30px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem;color:#8fa1ba;
+}
+.back-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:grid;place-items:center;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,111,235,.36);opacity:0;pointer-events:none;transition:opacity .25s;z-index:80;
+  font-size:1.1rem;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .trust{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:64px;background:#fff;
+    flex-direction:column;padding:12px clamp(16px,4vw,32px) 18px;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);gap:4px;
+  }
+  .nav-links.open{display:flex}
+  .nav-search{display:none}
+  .grid-3,.grid-4,.steps{grid-template-columns:1fr}
+  .news-item{grid-template-columns:76px 1fr}
+  .news-item .rank{display:none}
+  .trust{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:18px}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>小刀软件资源网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro">资源站简介</a>
+      <a href="#library">软件资源库</a>
+      <a href="#guide">下载指南</a>
+      <a href="#news">更新资讯</a>
+      <a href="#review">深度解析</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-search">
+      <input type="search" id="navSearch" placeholder="搜索软件名称" aria-label="搜索软件名称">
+      <button type="button" id="navSearchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">人工审核 · 无捆绑 · 每日更新</span>
+        <h1 id="hero-title">小刀软件资源网，让每一次软件下载都安心</h1>
+        <p class="lead">小刀软件资源网是一个专注电脑软件资源整理与分享的中文平台，覆盖办公效率、系统工具、设计创作、影音播放、开发辅助等常用类别。每个资源都经过人工核验与版本登记，页面提供清晰的文件大小、适用系统与功能说明，帮助你在小刀资源站快速找到真正用得上的软件。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">进入软件资源库</a>
+          <a class="btn btn-ghost" href="#guide">查看下载指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3,200+</strong><span>已收录软件条目</span></div>
+          <div><strong>18</strong><span>大类资源分组</span></div>
+          <div><strong>每日</strong><span>版本与资讯更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="近期热门软件示例">
+        <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="app-row">
+          <span class="app-icon a" aria-hidden="true">文</span>
+          <div class="meta"><strong>轻文文档助手</strong><span>办公效率 · 支持批量转换</span></div>
+          <span class="tag">热门</span>
+        </div>
+        <div class="app-row">
+          <span class="app-icon b" aria-hidden="true">洁</span>
+          <div class="meta"><strong>小刀系统清理工具</strong><span>系统工具 · 一键体检</span></div>
+          <span class="tag">精选</span>
+        </div>
+        <div class="app-row">
+          <span class="app-icon c" aria-hidden="true">绘</span>
+          <div class="meta"><strong>画境设计素材库</strong><span>设计创作 · 本地素材管理</span></div>
+          <span class="tag">新上</span>
+        </div>
+        <div class="app-row">
+          <span class="app-icon d" aria-hidden="true">影</span>
+          <div class="meta"><strong>影匣播放器</strong><span>影音娱乐 · 多格式解码</span></div>
+          <span class="tag">稳定</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 简介 -->
+  <section class="sec" id="intro" aria-labelledby="intro-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">关于小刀软件资源网</span>
+        <h2 id="intro-title">一个把“可信”放在第一位的软件资源站</h2>
+        <p>我们相信，软件下载站的价值不在于条目数量，而在于每一次点击背后的确定性。小刀软件资源网以稳定的资源整理流程，为普通用户与进阶用户提供清晰、可核对的软件信息。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">审</div>
+          <h3>条目人工审核</h3>
+          <p>每条软件资源在上架前都会核对名称、版本号、适用系统与功能描述，避免标题与内容不符，减少用户反复试错的时间成本。</p>
+        </article>
+        <article class="card accent">
+          <div class="ico" aria-hidden="true">净</div>
+          <h3>坚持无捆绑原则</h3>
+          <p>小刀资源站对安装流程保持克制，页面不设置诱导性下载入口，软件说明中标注安装时的注意事项，帮助你判断是否需要附加组件。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">新</div>
+          <h3>持续跟进版本</h3>
+          <p>常用软件版本变化频繁，编辑团队按类别跟进更新日志，把重要的变更、兼容性提示与已知问题写进详情页，方便你决定是否升级。</p>
+        </article>
+        <article class="card accent">
+          <div class="ico" aria-hidden="true">分</div>
+          <h3>场景化分类</h3>
+          <p>不只按软件类型分类，也按使用场景组织，例如办公协作、系统维护、图片处理、学习辅助，让小刀软件资源网更贴近真实使用需求。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">轻</div>
+          <h3>轻量页面体验</h3>
+          <p>页面结构简洁，减少无关装饰与自动加载内容，在普通网络环境下也能较快打开，方便你在需要时随手查阅资源信息。</p>
+        </article>
+        <article class="card accent">
+          <div class="ico" aria-hidden="true">答</div>
+          <h3>问题反馈通道</h3>
+          <p>遇到描述不符、链接失效或安装疑问，可以通过页面反馈入口说明情况，编辑会核对条目并更新说明，让资源库保持长期可用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资源库 -->
+  <section class="sec alt" id="library" aria-labelledby="library-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">软件资源库</span>
+        <h2 id="library-title">按类别浏览小刀软件资源网精选条目</h2>
+        <p>点击下方标签可快速筛选类别，每张卡片展示软件用途、适用系统与文件体积。收藏按钮仅在本页记录状态，方便你集中查看感兴趣的资源。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="软件类别筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="office" type="button">办公效率</button>
+        <button class="chip" data-cat="system" type="button">系统工具</button>
+        <button class="chip" data-cat="design" type="button">设计创作</button>
+        <button class="chip" data-cat="media" type="button">影音娱乐</button>
+        <button class="chip" data-cat="dev" type="button">开发辅助</button>
+      </div>
+      <div class="grid grid-3" id="softGrid">
+        <article class="card dl-card" data-cat="office" data-name="轻文文档助手">
+          <div class="top">
+            <span class="app-icon a" aria-hidden="true">文</span>
+            <div><div class="name">轻文文档助手</div><div class="sub">办公效率 · Windows 10/11</div></div>
+          </div>
+          <p class="desc">面向日常文档整理场景，支持批量格式转换、页码重排与文字校对提示，适合需要处理大量资料的学生与办公人群。</p>
+          <div class="foot"><span class="size">42.6 MB</span><button class="mini-btn" type="button">收藏</button></div>
+        </article>
+        <article class="card dl-card" data-cat="system" data-name="小刀系统清理工具">
+          <div class="top">
+            <span class="app-icon b" aria-hidden="true">洁</span>
+            <div><div class="name">小刀系统清理工具</div><div class="sub">系统工具 · Windows 7/10/11</div></div>
+          </div>
+          <p class="desc">用于查看磁盘占用、临时文件分布与启动项情况，提供分类清理建议，操作前会展示预计释放空间，避免误删重要数据。</p>
+          <div class="foot"><span class="size">28.4 MB</span><button class="mini-btn" type="button">收藏</button></div>
+        </article>
+        <article class="card dl-card" data-cat="design" data-name="画境设计素材库">
+          <div class="top">
+            <span class="app-icon c" aria-hidden="true">绘</span>
+            <div><div class="name">画境设计素材库</div><div class="sub">设计创作 · Windows / macOS</div></div>
+          </div>
+          <p class="desc">本地素材整理工具，支持标签化归档、缩略图预览与快速检索，帮助设计师把长期积累的图片、字体与模板管理得更有条理。</p>
+          <div class="foot"><span class="size">96.2 MB</span><button class="mini-btn" type="button">收藏</button></div>
+        </article>
+        <article class="card dl-card" data-cat="media" data-name="影匣播放器">
+          <div class="top">
+            <span class="app-icon d" aria-hidden="true">影</span>
+            <div><div class="name">影匣播放器</div><div class="sub">影音娱乐 · Windows 10/11</div></div>
+          </div>
+          <p class="desc">支持常见视频与音频格式解码，提供倍速播放、字幕载入与播放列表管理，界面简洁，适合本地影音资料日常观看。</p>
+          <div class="foot"><span class="size">63.7 MB</span><button class="mini-btn" type="button">收藏</button></div>
+        </article>
+        <article class="card dl-card" data-cat="dev" data-name="码栈代码片段管理">
+          <div class="top">
+            <span class="app-icon a" aria-hidden="true">码</span>
+            <div><div class="name">码栈代码片段管理</div><div class="sub">开发辅助 · Windows / macOS</div></div>
+          </div>
+          <p class="desc">用于收藏常用代码片段与命令，支持分组、语法高亮与关键词搜索，适合开发者整理跨项目复用的模板与工具脚本。</p>
+          <div class="foot"><span class="size">35.1 MB</span><button class="mini-btn" type="button">收藏</button></div>
+        </article>
+        <article class="card dl-card" data-cat="office" data-name="简表数据整理">
+          <div class="top">
+            <span class="app-icon b" aria-hidden="true">表</span>
+            <div><div class="name">简表数据整理</div><div class="sub">办公效率 · Windows 10/11</div></div>
+          </div>
+          <p class="desc">针对表格数据的去重、拆分、合并与格式统一提供可视化操作，减少手工处理重复数据的步骤，适合行政与运营岗位。</p>
+          <div class="foot"><span class="size">51.8 MB</span><button class="mini-btn" type="button">收藏</button></div>
+        </article>
+        <article class="card dl-card" data-cat="system" data-name="启项管家">
+          <div class="top">
+            <span class="app-icon c" aria-hidden="true">启</span>
+            <div><div class="name">启项管家</div><div class="sub">系统工具 · Windows 10/11</div></div>
+          </div>
+          <p class="desc">集中查看开机启动项与服务状态，标注来源程序与影响范围，支持逐项启用或延后启动，帮助系统保持顺畅。</p>
+          <div class="foot"><span class="size">19.6 MB</span><button class="mini-btn" type="button">收藏</button></div>
+        </article>
+        <article class="card dl-card" data-cat="design" data-name="色板配色记录">
+          <div class="top">
+            <span class="app-icon d" aria-hidden="true">色</span>
+            <div><div class="name">色板配色记录</div><div class="sub">设计创作 · Windows / macOS</div></div>
+          </div>
+          <p class="desc">收集与整理配色方案的轻量工具，支持色值转换、方案分组与导出，适合网页设计、平面设计与内容创作参考。</p>
+          <div class="foot"><span class="size">12.3 MB</span><button class="mini-btn" type="button">收藏</button></div>
+        </article>
+        <article class="card dl-card" data-cat="media" data-name="声记音频剪辑">
+          <div class="top">
+            <span class="app-icon a" aria-hidden="true">声</span>
+            <div><div class="name">声记音频剪辑</div><div class="sub">影音娱乐 · Windows 10/11</div></div>
+          </div>
+          <p class="desc">面向播客与短视频配音的入门剪辑工具，支持波形裁剪、降噪与淡入淡出，导出前可预览效果，操作路径清晰。</p>
+          <div class="foot"><span class="size">74.5 MB</span><button class="mini-btn" type="button">收藏</button></div>
+        </article>
+        <div class="empty-tip" id="emptyTip">该类别暂无匹配条目，可切换其他标签继续浏览小刀软件资源网资源库。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 下载指南 -->
+  <section class="sec" id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">下载指南</span>
+        <h2 id="guide-title">在小刀资源站获取软件的四步流程</h2>
+        <p>从了解需求到完成安装，清晰的流程能减少不必要的重复操作。以下步骤适用于小刀软件资源网的全部软件条目。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>明确使用需求</h3>
+          <p>先确认自己要解决的问题，例如文档转换、系统清理或素材归档，再按类别进入对应资源分组。</p>
+        </div>
+        <div class="step">
+          <h3>核对版本信息</h3>
+          <p>查看详情页中的版本号、更新日期、适用系统与文件大小，确认与当前设备环境相匹配。</p>
+        </div>
+        <div class="step">
+          <h3>阅读安装提示</h3>
+          <p>留意说明中的安装注意事项，了解默认选项含义，按需取消无关组件，保持安装过程可控。</p>
+        </div>
+        <div class="step">
+          <h3>反馈使用问题</h3>
+          <p>如发现描述不符或运行异常，通过页面反馈入口说明情况，编辑会核对并更新条目信息。</p>
+        </div>
+      </div>
+      <div class="trust" style="margin-top:26px">
+        <div><strong>3,200+</strong><span>软件条目累计收录</span></div>
+        <div><strong>18 类</strong><span>场景化资源分组</span></div>
+        <div><strong>24 小时</strong><span>常见反馈处理周期</span></div>
+        <div><strong>98%</strong><span>条目信息完整度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="sec alt" id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">更新资讯</span>
+        <h2 id="news-title">小刀软件资源网近期动态与软件观察</h2>
+        <p>记录资源库更新、版本变化与使用建议，帮助你了解小刀资源站的最新整理方向。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">12/01<span>2026</span></div>
+          <div>
+            <h3>办公效率分组完成新一轮版本登记</h3>
+            <p>轻文文档助手、简表数据整理等条目补充了适用系统说明与文件体积核对结果，方便用户按设备环境筛选。</p>
+          </div>
+          <span class="rank">更新</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11/27<span>2026</span></div>
+          <div>
+            <h3>系统工具类目新增启动项说明规范</h3>
+            <p>针对启动项管理类软件，详情页统一增加影响范围标注，说明各项对开机速度与系统资源占用的可能影响。</p>
+          </div>
+          <span class="rank">规范</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11/21<span>2026</span></div>
+          <div>
+            <h3>设计创作素材管理条目受到关注</h3>
+            <p>画境设计素材库与色板配色记录等条目访问量上升，编辑补充了素材归档与配色导出的使用建议。</p>
+          </div>
+          <span class="rank">观察</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11/15<span>2026</span></div>
+          <div>
+            <h3>小刀软件资源网优化移动端浏览体验</h3>
+            <p>资源库筛选与导航折叠在小屏幕设备上完成调整，减少横向滚动，提升手机上查阅软件信息的便利性。</p>
+          </div>
+          <span class="rank">体验</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11/08<span>2026</span></div>
+          <div>
+            <h3>影音娱乐分组补充格式兼容性提示</h3>
+            <p>影匣播放器与声记音频剪辑的详情页新增常见格式支持说明，帮助用户提前判断是否符合自己的使用场景。</p>
+          </div>
+          <span class="rank">提示</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 深度解析 -->
+  <section class="sec" id="review" aria-labelledby="review-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">深度解析</span>
+        <h2 id="review-title">为什么选择小刀软件资源网整理软件资源</h2>
+        <p>软件下载站的长期价值，取决于信息是否准确、维护是否持续。以下从资源整理、信息呈现与使用习惯三个角度，说明小刀资源站的编辑思路。</p>
+      </div>
+      <div class="article-block">
+        <div class="article-meta">
+          <span>作者：小刀软件资源网编辑部</span>
+          <span>更新：2026 年 12 月 3 日</span>
+          <span>阅读约 6 分钟</span>
+        </div>
+        <p>很多人第一次接触软件下载站，是在急需一个工具的时候。搜索、点开、下载、安装，整个过程往往只有几分钟，但留下的影响可能持续很久：一个来源不明的安装包，可能带来弹窗、捆绑组件甚至系统性能下降。小刀软件资源网从建立之初就把“可核对”作为编辑原则，软件条目不追求堆量，而是尽量把名称、版本、用途、适用系统这些基础信息写清楚，让用户在下单前就能做出判断。</p>
+        <h3>资源整理：按场景而不是按热度归类</h3>
+        <p>常见的软件分类多按工具类型划分，但用户真正思考问题时，往往是从场景出发的：我要整理一批表格、我要给电脑做一次体检、我要把零散素材归档。小刀资源站因此在类型分类之外，增加了场景化分组，把办公效率、系统工具、设计创作、影音娱乐、开发辅助等类目与具体任务关联起来。这样的组织方式让资源库不只是一个列表，而更接近一份可以按需查阅的软件索引。</p>
+        <div class="quote">编辑团队在每次上架前会核对三件事：软件名称是否与实际功能一致、版本信息是否与更新记录对应、页面描述是否足以让用户判断适用性。三件事缺一，条目就会退回补充。</div>
+        <h3>信息呈现：把复杂说明写得可读</h3>
+        <p>软件详情页最容易出现的问题是说明过于笼统，例如“功能强大”“操作简单”这类描述，看似完整，实际无法帮助用户决策。小刀软件资源网更倾向于写出具体能力边界：支持哪些格式、在哪些系统上运行、处理大文件时有什么限制、安装时需要注意哪些选项。这些内容不一定华丽，但能减少下载后的落差感，也让用户对工具形成合理预期。</p>
+        <h3>使用习惯：让下载回归理性</h3>
+        <p>软件工具的使用应当服务于具体目标。小刀资源站鼓励用户在下载前先明确需求，再选择条目，而不是被排行榜或弹窗牵着走。收藏功能、类别筛选与搜索提示，都是为了让浏览过程更可控。当你把常用软件整理成自己的清单，后续维护电脑与更新工具会轻松很多，这也是小刀软件资源网希望传递的使用方式。</p>
+        <h3>持续维护：比一次上架更重要</h3>
+        <p>软件是会变化的，版本迭代、系统兼容性调整、界面改动都会影响使用体验。小刀软件资源网把维护视为长期工作，定期回看条目描述是否仍然准确，遇到用户反馈会优先核对信息而不是简单删除。正是这种持续维护，让资源库在时间推移中依然可信，也让小刀资源站成为许多用户收藏夹里长期保留的一个网址。</p>
+        <div class="article-actions">
+          <button class="act-btn" id="likeBtn" type="button"><span aria-hidden="true">♡</span> 点赞 <span id="likeCount">126</span></button>
+          <button class="act-btn" id="markBtn" type="button"><span aria-hidden="true">☆</span> 收藏本篇</button>
+          <button class="act-btn" id="copyBtn" type="button"><span aria-hidden="true">⧉</span> 复制链接</button>
+          <button class="act-btn" id="shareBtn" type="button"><span aria-hidden="true">↗</span> 分享提示</button>
+          <button class="act-btn" id="submitBtn" type="button"><span aria-hidden="true">✎</span> 投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec alt" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于小刀软件资源网的常见疑问</h2>
+        <p>整理用户在使用小刀资源站过程中较常提出的问题，帮助你在浏览资源库前获得基本了解。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小刀软件资源网的软件资源是如何整理的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>编辑团队按类别收集软件条目，核对名称、版本、适用系统与功能描述后录入资源库，并定期回看信息是否仍然准确。遇到用户反馈会优先复核条目内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的收藏按钮会同步到其他设备吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当前收藏状态仅记录在本次浏览的页面中，用于临时标记感兴趣的条目，刷新页面后会恢复初始状态，暂不涉及账号同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断某个软件是否适合我的电脑？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先查看详情中的适用系统与文件体积，再结合自己的设备配置和使用需求判断。如果条目说明中标注了兼容性提示，请优先阅读该部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现软件描述与实际情况不符怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以通过页面的投稿或反馈入口说明具体问题，包括条目名称、出现差异的位置与截图信息。编辑核对后会更新描述或调整条目状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小刀资源站会持续更新软件版本吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常用软件会按类别定期跟进版本与更新说明，重要变更会写入详情页。由于软件更新频率不同，具体条目的更新时间以页面展示为准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>小刀软件资源网</h3>
+        <p>专注绿色安全的电脑软件资源整理与分享，用清晰的信息帮助用户做出更稳妥的选择。小刀资源站，让软件下载回归简单。</p>
+      </div>
+      <div>
+        <h3>资源分类</h3>
+        <a href="#library">办公效率软件</a><br>
+        <a href="#library">系统工具软件</a><br>
+        <a href="#library">设计创作软件</a><br>
+        <a href="#library">影音娱乐软件</a>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <a href="#intro">资源站简介</a><br>
+        <a href="#guide">下载指南</a><br>
+        <a href="#news">更新资讯</a><br>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <a href="#review">深度解析</a><br>
+        <a href="#faq">使用疑问</a><br>
+        <a href="#top">返回顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小刀软件资源网 · 软件资源整理与分享</span>
+      <span>页面内容用于展示资源整理思路，具体信息以条目说明为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿与反馈</h3>
+    <p style="font-size:.9rem;color:#43536b;margin:0">如果你发现条目描述需要补充，或希望推荐一款适合收录的软件，可以在这里留下信息。</p>
+    <label for="mName">软件或条目名称</label>
+    <input id="mName" type="text" placeholder="例如：轻文文档助手">
+    <label for="mMsg">补充说明</label>
+    <textarea id="mMsg" placeholder="请描述需要更新或反馈的具体内容"></textarea>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" id="modalCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="modalSend" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小刀软件资源网",
+  "alternateName":"小刀资源站",
+  "url":"https://www.xiaodao-soft.com/",
+  "description":"小刀软件资源网专注绿色安全电脑软件下载，提供办公、系统工具、设计、影音等软件资源，人工审核、无捆绑、快速更新。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"小刀软件资源网",
+    "url":"https://www.xiaodao-soft.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xiaodao-soft.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 类别筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#softGrid .dl-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  function filterCards(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      filterCards(chip.getAttribute('data-cat'));
+    });
+  });
+
+  /* 搜索：真实前端过滤 */
+  var navSearch = document.getElementById('navSearch');
+  var navSearchBtn = document.getElementById('navSearchBtn');
+  function doSearch(){
+    var kw = navSearch.value.trim().toLowerCase();
+    if(!kw){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      document.querySelector('#filterBar .chip[data-cat="all"]').classList.add('active');
+      filterCards('all');
+      showToast('已显示全部软件条目');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.getAttribute('data-name') || '') + ' ' + card.textContent.toLowerCase();
+      var match = text.indexOf(kw) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    showToast(visible > 0 ? '找到 ' + visible + ' 个相关软件条目' : '未找到匹配条目，可尝试其他关键词');
+    document.getElementById('library').scrollIntoView({behavior:'smooth'});
+  }
+  navSearchBtn.addEventListener('click', doSearch);
+  navSearch.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 收藏状态切换 */
+  Array.prototype.slice.call(document.querySelectorAll('.mini-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入本页收藏标记' : '已取消收藏标记');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? (n + 1) : (n - 1);
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.querySelector('span').textContent = liked ? '♥' : '♡';
+    showToast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  });
+
+  /* 收藏本篇 */
+  var markBtn = document.getElementById('markBtn');
+  var marked = false;
+  markBtn.addEventListener('click', function(){
+    marked = !marked;
+    markBtn.classList.toggle('marked', marked);
+    markBtn.querySelector('span').textContent = marked ? '★' : '☆';
+    markBtn.lastChild.textContent = marked ? ' 已收藏本篇' : ' 收藏本篇';
+    showToast(marked ? '本篇解析已收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'小刀软件资源网', text:'值得收藏的软件资源整理站点', url:window.location.href})
+        .catch(function(){});
+    } else {
+      showToast('可复制页面链接分享给朋友');
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  function openModal(){ modalMask.classList.add('show'); }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal(); });
+  document.getElementById('modalSend').addEventListener('click', function(){
+    var name = document.getElementById('mName').value.trim();
+    var msg = document.getElementById('mMsg').value.trim();
+    if(!name || !msg){
+      showToast('请填写名称与补充说明后再提交');
+      return;
+    }
+    document.getElementById('mName').value = '';
+    document.getElementById('mMsg').value = '';
+    closeModal();
+    showToast('反馈已提交，感谢你对小刀软件资源网的支持');
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
